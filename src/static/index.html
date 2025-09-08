@@ -5,6 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mergington High School Activities</title>
     <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* ...existing code... */
+      .participants-section {
+        background: #f8f9fa;
+        border-radius: 8px;
+        padding: 0.5em 1em 1em 1em;
+        margin: 0.5em 0 1em 0;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+      }
+      .participants-section strong {
+        display: block;
+        margin-bottom: 0.3em;
+        color: #2d3a4a;
+        font-size: 1.05em;
+      }
+      .participants-list {
+        margin: 0;
+        padding-left: 1.2em;
+        list-style-type: disc;
+        color: #3a3a3a;
+        font-size: 0.98em;
+      }
+      .participants-list li {
+        margin-bottom: 0.15em;
+        word-break: break-all;
+      }
+      .participants-list em {
+        color: #888;
+      }
+    </style>
   </head>
   <body>
     <header>
@@ -26,7 +56,12 @@
         <form id="signup-form">
           <div class="form-group">
             <label for="email">Student Email:</label>
-            <input type="email" id="email" required placeholder="your-email@mergington.edu" />
+            <input
+              type="email"
+              id="email"
+              required
+              placeholder="your-email@mergington.edu"
+            />
           </div>
           <div class="form-group">
             <label for="activity">Select Activity:</label>
@@ -38,6 +73,15 @@
           <button type="submit">Sign Up</button>
         </form>
         <div id="message" class="hidden"></div>
+      </section>
+
+      <section class="participants-section">
+        <strong>Participants List</strong>
+        <ul class="participants-list">
+          <!-- Participants will be listed here -->
+          <li>John Doe <em>(john.doe@mergington.edu)</em></li>
+          <li>Jane Smith <em>(jane.smith@mergington.edu)</em></li>
+        </ul>
       </section>
     </main>
 
